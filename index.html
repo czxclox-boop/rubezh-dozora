@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<link rel="icon" href="data:,"><title>Рубеж дозора</title>
+<style>
+*{box-sizing:border-box;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
+html,body,canvas,#cover{margin:0;width:100%;height:100%;overflow:hidden;touch-action:none;overscroll-behavior:none}
+body{background:#0b1821;color:#e5f7f5;font-family:Arial,sans-serif}
+canvas,#cover{position:fixed;inset:0;outline:none}
+#cover{display:grid;place-content:center;text-align:center;background:radial-gradient(ellipse at 50% 70%,#1d4655,#09151f 75%)}
+#cover[hidden]{display:none}
+h1{font:700 clamp(20px,5vw,52px) Georgia,serif;letter-spacing:.055em;margin:0 0 24px}
+#track{height:6px;border:1px solid #5b8892;background:#09151f}
+#bar{height:100%;background:#76eedb;box-shadow:0 0 14px #58e2ca;transform-origin:left;transform:scaleX(0)}
+p{color:#abd2da;font-size:16px}
+button{color:white;background:#22525f;border:1px solid #83dfd5;padding:12px}
+</style>
+
+</head>
+<body>
+<canvas id="unity-canvas" tabindex="0" aria-label="Рубеж дозора"></canvas>
+<div id="cover"><h1>РУБЕЖ ДОЗОРА</h1><div id="track"><div id="bar"></div></div><p id="status">Загрузка…</p><button hidden id="retry">Повторить</button></div>
+<script src="Build/WebOutpost.loader.js"></script>
+<script src="watch.js"></script>
+</body></html>
+
